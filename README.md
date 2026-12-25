@@ -10,7 +10,7 @@ seen from both sides, signs on a wall, at their **true size**. This repository h
 > **Built with Claude Code**, an AI coding assistant that wrote much of the code. The design work, the art direction and every approval are mine.
 
 The site has 303 static pages in French, Turkish and English, 70 works, no ready-made theme and no interface library.
-It can be seen at a [temporary address](https://halisenturk.github.io/en/) until its own domain is ready.
+It can be seen at [webinsertion.com](https://webinsertion.com/en/).
 
 ## From a print file to a web page
 
