@@ -9,7 +9,7 @@ seen from both sides, signs on a wall, at their **true size**. This repository h
 
 > **Built with Claude Code**, an AI coding assistant that wrote much of the code. The design work, the art direction and every approval are mine.
 
-The site has 197 static pages in French and Turkish, 68 works, no ready-made theme and no interface library. It is not online yet.
+The site has 197 static pages in French and Turkish, 68 works, no ready-made theme and no interface library.
 
 ## From a print file to a web page
 
