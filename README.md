@@ -9,7 +9,8 @@ seen from both sides, signs on a wall, at their **true size**. This repository h
 
 > **Built with Claude Code**, an AI coding assistant that wrote much of the code. The design work, the art direction and every approval are mine.
 
-The site has 197 static pages in French and Turkish, 68 works, no ready-made theme and no interface library.
+The site has 303 static pages in French, Turkish and English, 70 works, no ready-made theme and no interface library.
+It can be seen at a [temporary address](https://halisenturk.github.io/en/) until its own domain is ready.
 
 ## From a print file to a web page
 
@@ -57,7 +58,8 @@ node screenshots/capture.mjs https://example.com example ./out
 
 - **Originals are read-only.** Everything else can be rebuilt from them.
 - **Check first, render later.** Three renders run side by side on a [home server](https://github.com/halisenturk/homelab) without a usable GPU, so a mistake costs time.
-- **Both languages or nothing.** A page with a missing section in one language does not build.
+- **Every language or nothing.** The French sentence is the key of its translation. When it changes, the build stops until the translation
+  is renewed, so a translation cannot grow old in silence.
 
 These are readable rewrites of the tools I use, reduced to what works on its own. Tested with Blender 5.2, Node 22 and Chrome on Ubuntu.
 
