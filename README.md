@@ -1,6 +1,6 @@
 # Webinsertion Studio: the tools behind a designer's portfolio
 
-I am also a freelance graphic designer. My portfolio site shows printed work as it exists in reality: menus whose pages turn, cards
+My portfolio site shows printed work as it exists in reality: menus whose pages turn, cards
 seen from both sides, signs on a wall, at their **true size**. This repository holds the production tools behind it.
 
 ![An open A4 booklet and three business cards, rendered by the code in this repository](docs/mockup.jpg)
